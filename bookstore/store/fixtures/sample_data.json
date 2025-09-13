@@ -1,0 +1,30 @@
+[
+    {
+      "model": "store.author",
+      "pk": 1,
+      "fields": {
+        "name": "J.K. Rowling",
+        "bio": "Author of Harry Potter series"
+      }
+    },
+    {
+      "model": "store.category",
+      "pk": 1,
+      "fields": {
+        "name": "Fantasy"
+      }
+    },
+    {
+      "model": "store.book",
+      "pk": 1,
+      "fields": {
+        "title": "Harry Potter and the Philosopher's Stone",
+        "author": 1,
+        "category": 1,
+        "price": "499.00",
+        "rating": 4.9,
+        "published_date": "1997-06-26"
+      }
+    }
+  ]
+  
